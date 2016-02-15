@@ -3,7 +3,8 @@
 Welcome to the pyCuda_Houdini wiki!
 
 Introduction
-Goals
+
+#Goals
 Code
 Examples
 Tutorials 
