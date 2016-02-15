@@ -2,7 +2,7 @@
 ***
 Welcome to the pyCuda_Houdini wiki!
 
-# Introduction
+## Introduction
 
 # Goals
 # Code
